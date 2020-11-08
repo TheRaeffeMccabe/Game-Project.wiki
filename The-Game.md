@@ -10,7 +10,7 @@ If you fall through the Map you die and then a Dead screen should pop up showing
  
 
 # How do you play the game/ controls?
-Objective is to find a way to Get the Golden Ball and Win.
+Objective is to find a way to Get the Purple heart and Win., Once in contact with purple ball you win (With a winner Screen)
 Left arrow = Player move left   
 Right arrow = Player move Right   
 up arrow = Player move Up    
