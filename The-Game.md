@@ -1,6 +1,6 @@
 # How do you win? 
-Get the Golden Ball and Win, without falling.
-If you fall you will have to restart, reseting your progress.
+Get the Real heart and Win, without falling.
+Contact with the real hearts area will activate the win screen showing "Congrats" and "username"
 
  
 
@@ -22,13 +22,13 @@ up arrow = Player move Up
 # What sprites are involved? 
 player Sprite is a Heart
 Box's are At random across the map.
-Golden ball will be at the right side of the map.
+Real heart will be at the left side of the map.
 
  
 
 # How does each sprite behave?  
-Heart Sprite Has gravity and is able to jump and move left to right.
-Contact with the golden ball with a player should cause the winning screen to come up.
+Heart Sprite Has gravity and is able to fly and move left to right.
+Contact with the Real heart with a player should cause the winning screen to come up.
 Box's should be Objects that you cannot go through and have to go around or stand on.
 
 
@@ -40,9 +40,9 @@ Const: PLayer Size
 const LEFT_KEY = ;
 const UP_KEY = ;
 const RIGHT_KEY = ;
-I will need Variables for My player, Box's, background and Golden Ball.
+I will need Variables for My player, Box's, background and Real heart.
 An Array will be required for the Box's locations and will have to have to have Golden ball in a fixed position.;
-
+Need else and if's for Losing and winning screens
 
 
  
